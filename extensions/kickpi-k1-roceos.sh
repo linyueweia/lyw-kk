@@ -16,7 +16,7 @@
 # ══════════════════════════════════════════════════════════════════════════
 
 # 载荷 sha256（与 release roceos-payload-v2 一致；内容一变就报错）
-ROCEOS_PAYLOAD_SHA256="1d52354cf98b11b666cf716c8c6d915c81bf598ff855c146b609d183ef323860"
+ROCEOS_PAYLOAD_SHA256="b60c1235c6d8caa39a890e4296b9ed0c8c984199491cba84a6b0e07a712f6cee"
 
 function post_post_debootstrap_tweaks__kickpi_k1_roceos() {
 	display_alert "Installing roceos web UI (KICKPI K1)" "$EXTENSION" "info"
